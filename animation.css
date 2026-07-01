@@ -1,0 +1,23 @@
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+h1{
+    color: purple;
+    font-size: 30px;
+    animation: animatewelcome 1.5s ease-out forwards;
+}
+@keyframes animatewelcome{
+    from{
+        opacity: o;
+        transform: translateY(50px) scale(0.5);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
